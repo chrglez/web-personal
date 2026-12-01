@@ -11,7 +11,7 @@ export const Footer = () => {
     const { t } = useLang();
 
     return (
-        <footer className="bg-ulpgc-gray-dark text-ulpgc-gray-50 py-10 px-6">
+        <footer className="bg-ulpgc-gray-dark dark:bg-[#111214] text-ulpgc-gray-50 py-10 px-6">
             <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
                 <div className="text-center md:text-left">
                     <p className="font-heading font-bold text-white text-sm">
