@@ -39,17 +39,6 @@ export const Projects = () => {
                                     />
                                 )}
 
-                                {/* Tags overlay */}
-                                <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                                    {project.tags.map(tag => (
-                                        <span
-                                            key={tag}
-                                            className="px-2 py-0.5 bg-ulpgc-gray-dark/70 text-white text-xs font-medium rounded-full backdrop-blur-sm"
-                                        >
-                                            {tag}
-                                        </span>
-                                    ))}
-                                </div>
                             </div>
 
                             {/* Content */}
@@ -66,6 +55,16 @@ export const Projects = () => {
                                         project.title
                                     )}
                                 </h3>
+                                <div className="flex flex-wrap gap-1.5 mb-2">
+                                    {project.tags.map(tag => (
+                                        <span
+                                            key={tag}
+                                            className="px-2 py-0.5 bg-ulpgc-gray-10 text-ulpgc-gray text-xs font-medium rounded-full"
+                                        >
+                                            {tag}
+                                        </span>
+                                    ))}
+                                </div>
                                 <p className="text-ulpgc-gray text-sm leading-relaxed flex-grow">
                                     {desc}
                                 </p>
